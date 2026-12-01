@@ -22,6 +22,9 @@ namespace AlgoritmerStudentLista
             Name = name;
             Grade = grade;
         }
+
+
+
         public string GetDescription()
         {
             return $"Student: {Name} , Grade: {Grade}";
